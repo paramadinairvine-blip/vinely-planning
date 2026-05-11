@@ -106,19 +106,19 @@ development_status:
 
   # --- Epic 7: Data Backup, Export & Privacy Controls ---
   epic-7: backlog
-  7-1-csv-export: backlog
-  7-2-encrypted-backup-google-drive-manual: backlog
-  7-3-auto-backup-scheduler: backlog
-  7-4-restore-from-backup: backlog
-  7-5-delete-my-data-uu-pdp-compliance: backlog
+  7-1-csv-export: done
+  7-2-encrypted-backup-google-drive-manual: deferred
+  7-3-auto-backup-scheduler: deferred
+  7-4-restore-from-backup: deferred
+  7-5-delete-my-data-uu-pdp-compliance: done
   epic-7-retrospective: optional
 
   # --- Epic 8: Notifications & Reminders ---
-  epic-8: backlog
-  8-1-daily-reminder-configurable: backlog
-  8-2-weekly-summary-notification: backlog
-  8-3-quiet-hours-frequency-cap: backlog
-  8-4-notification-settings-screen: backlog
+  epic-8: in-progress
+  8-1-daily-reminder-configurable: partial
+  8-2-weekly-summary-notification: partial
+  8-3-quiet-hours-frequency-cap: partial
+  8-4-notification-settings-screen: done
   epic-8-retrospective: optional
 
   # ============================================================
