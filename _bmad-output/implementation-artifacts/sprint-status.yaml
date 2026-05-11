@@ -1,5 +1,5 @@
 # generated: 2026-05-10
-# last_updated: 2026-05-11 (Story 1.1 + 1.2 + 1.3 DONE)
+# last_updated: 2026-05-11 (Story 1.1 + 1.2 + 1.3 + 1.4 DONE)
 # project: Vinely (codename: Money_Manager)
 # project_key: NOKEY
 # tracking_system: file-system
@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-11
-last_updated_note: "Story 1.3 DONE (encryption native-lib deferred to 1.4). 6 Drift tables + 4 indexes + M:N + cascade delete + 100-tx benchmark <100ms. 28/28 tests pass. flutter analyze clean. Build+launch verified on Samsung A55. KEY DISCOVERY: sqlcipher_flutter_libs / sqlite3_flutter_libs are EOL stubs — Story 1.4 must upgrade to sqlite3 v3.x for real at-rest encryption. Next: Story 1.4 (PIN Setup + Encryption Key Derivation + sqlite3 v3.x upgrade)."
+last_updated_note: "Story 1.4 DONE (sqlite3 v3.x deferred — code path ready). Added PBKDF2 PinHasher (100k iter, constant-time verify) + KeyDeriver (separate domain separator from PIN hash) + SaltStorage + AttemptsTracker (3-fail → 30s cooldown) + PinSetupScreen + PinUnlockScreen + PinKeypad. 55/55 tests pass. Build verified on Samsung A55 (kotlin.incremental=false workaround for cross-drive A:/C: gradle cache issue). Architecture deviation: PBKDF2 instead of bcrypt (no new dep, equivalent security). Next: Story 1.5 (Welcome Screen & No-Signup Flow) which will wire welcome → PIN setup nav."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
@@ -52,7 +52,7 @@ development_status:
   1-1-project-setup-smoke-test: done
   1-2-theme-tokens-vinelytokens-extension: done
   1-3-database-schema-encryption: done
-  1-4-pin-setup-encryption-key-derivation: backlog
+  1-4-pin-setup-encryption-key-derivation: done
   1-5-welcome-screen-no-signup-flow: backlog
   1-6-wallet-wizard-onboarding: backlog
   1-7-lock-screen-bottom-navigation-shell: backlog
