@@ -72,10 +72,10 @@ development_status:
 
   # --- Epic 3: Wallet & Transfer Management ---
   epic-3: backlog
-  3-1-wallet-list-detail-view: backlog
-  3-2-add-edit-delete-wallet: backlog
-  3-3-transfer-antar-wallet-anti-double-counting: backlog
-  3-4-wallet-picker-sheet: backlog
+  3-1-wallet-list-detail-view: done
+  3-2-add-edit-delete-wallet: done
+  3-3-transfer-antar-wallet-anti-double-counting: done
+  3-4-wallet-picker-sheet: done
   epic-3-retrospective: optional
 
   # --- Epic 4: Categories & Tags ---
