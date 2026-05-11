@@ -54,7 +54,7 @@ development_status:
   1-3-database-schema-encryption: done
   1-4-pin-setup-encryption-key-derivation: done
   1-5-welcome-screen-no-signup-flow: done
-  1-6-wallet-wizard-onboarding: backlog
+  1-6-wallet-wizard-onboarding: done
   1-7-lock-screen-bottom-navigation-shell: backlog
   epic-1-retrospective: optional
 
