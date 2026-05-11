@@ -1,5 +1,5 @@
 # generated: 2026-05-10
-# last_updated: 2026-05-11 (Story 1.1 8/10 tasks done — blocked on Task 6 device verification)
+# last_updated: 2026-05-11 (Story 1.1 DONE — all 10 ACs verified including Samsung A55)
 # project: Vinely (codename: Money_Manager)
 # project_key: NOKEY
 # tracking_system: file-system
@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-11
-last_updated_note: "Story 1.1: 9/10 ACs verified (AC4 emulator confirmed via AVD vinely_pixel Android 14, screenshot at story-1-1-emulator-screenshot.png). Sisa: AC5 device fisik — handoff to Irvine. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning."
+last_updated_note: "Story 1.1 DONE. All 10 ACs verified — emulator (AVD vinely_pixel Android 14) + Samsung Galaxy A55 (SM-A556E, Android 14, arm64) both showing 'Hello Vinely', console clean. Screenshots: story-1-1-emulator-screenshot.png, story-1-1-samsung-a55-screenshot.png. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning. Next: Story 1.2 (Theme Tokens — sage/terracotta VinelyTokens extension)."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
@@ -49,7 +49,7 @@ development_status:
 
   # --- Epic 1: Foundation & Onboarding ---
   epic-1: in-progress
-  1-1-project-setup-smoke-test: in-progress
+  1-1-project-setup-smoke-test: done
   1-2-theme-tokens-vinelytokens-extension: backlog
   1-3-database-schema-encryption: backlog
   1-4-pin-setup-encryption-key-derivation: backlog
