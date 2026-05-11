@@ -1,5 +1,5 @@
 # generated: 2026-05-10
-# last_updated: 2026-05-11 (Story 1.1 DONE — all 10 ACs verified including Samsung A55)
+# last_updated: 2026-05-11 (Story 1.1 + 1.2 DONE)
 # project: Vinely (codename: Money_Manager)
 # project_key: NOKEY
 # tracking_system: file-system
@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-11
-last_updated_note: "Story 1.1 DONE. All 10 ACs verified — emulator (AVD vinely_pixel Android 14) + Samsung Galaxy A55 (SM-A556E, Android 14, arm64) both showing 'Hello Vinely', console clean. Screenshots: story-1-1-emulator-screenshot.png, story-1-1-samsung-a55-screenshot.png. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning. Next: Story 1.2 (Theme Tokens — sage/terracotta VinelyTokens extension)."
+last_updated_note: "Story 1.2 DONE. Sage/terracotta/cream ColorScheme + 14-style Plus Jakarta Sans TextTheme + VinelyTokens ThemeExtension (spacing/motion/shape/semantic) all wired. 19 unit/widget tests pass. Verified on Samsung A55 in dark mode — all swatches + numeric display + semantic chips render correctly. Screenshot: story-1-2-samsung-a55-screenshot.png. Next: Story 1.3 (Database Schema & SQLCipher Encryption)."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
@@ -50,7 +50,7 @@ development_status:
   # --- Epic 1: Foundation & Onboarding ---
   epic-1: in-progress
   1-1-project-setup-smoke-test: done
-  1-2-theme-tokens-vinelytokens-extension: backlog
+  1-2-theme-tokens-vinelytokens-extension: done
   1-3-database-schema-encryption: backlog
   1-4-pin-setup-encryption-key-derivation: backlog
   1-5-welcome-screen-no-signup-flow: backlog
