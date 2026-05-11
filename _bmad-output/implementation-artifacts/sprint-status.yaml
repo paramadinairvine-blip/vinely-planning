@@ -99,9 +99,9 @@ development_status:
 
   # --- Epic 6: Backfill & Gap Recovery ---
   epic-6: backlog
-  6-1-gap-detection-logic: backlog
-  6-2-backfill-flow-screen: backlog
-  6-3-tidak-tercatat-status: backlog
+  6-1-gap-detection-logic: done
+  6-2-backfill-flow-screen: done
+  6-3-tidak-tercatat-status: done
   epic-6-retrospective: optional
 
   # --- Epic 7: Data Backup, Export & Privacy Controls ---
