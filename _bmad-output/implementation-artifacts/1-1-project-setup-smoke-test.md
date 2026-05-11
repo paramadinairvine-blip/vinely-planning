@@ -240,35 +240,80 @@ Sebelum marking story ini "done":
 
 ### Agent Model Used
 
-_To be filled by dev agent saat eksekusi (e.g., Claude Sonnet 4.6, Cursor Composer, dll.)_
+- Bootstrap & deps (2026-05-11): Claude Code (Sonnet 4.6, BMad dev-story workflow)
+- Verification & git setup (2026-05-11): Claude Code (Opus 4.7, 1M context)
 
 ### Debug Log References
 
-_To be filled saat ada notable debug events_
+- `dart run build_runner build --delete-conflicting-outputs`: Warning "SDK language version 3.11.0 is newer than `analyzer` language version 3.9.0" — non-blocking, akan resolve sendiri saat package upgrade. 2 outputs written (drift_dev). Run di Story 1.3 saat schema Drift real ditambah.
 
 ### Completion Notes List
 
-_To be filled saat eksekusi — dokumentasi keputusan, gotchas, learning_
+- **AC1 ✅** Bootstrap via `flutter create vinely --org com.irvine --platforms android` sukses
+- **AC2 ✅** 14 curated dependencies di pubspec.yaml, `flutter pub get` resolved tanpa conflict (pubspec.lock generated)
+- **AC3 ✅** `dart run build_runner build` sukses (36s, 2 outputs — riverpod_generator + drift_dev placeholder)
+- **AC4/AC5 ⏸️** Pending — butuh Irvine verify di emulator + device fisik (lihat hand-off di bawah)
+- **AC6 ⏸️** Pending — paired dengan AC4/AC5 (verify console clean saat `flutter run`)
+- **AC7 ✅** `flutter test` pass — "Hello Vinely renders" 1/1
+- **AC8 ✅** `flutter analyze` clean — "No issues found" (37.8s)
+- **AC9 ✅** Git init di vinely/, first commit `f3981ff`, pushed ke github.com/paramadinairvine-blip/Vinely (private). Planning artifacts terpisah di github.com/paramadinairvine-blip/vinely-planning (private).
+- **AC10 ✅** README.md ada di vinely/, setup steps reproducible
+
+**Key decisions:**
+- 2 repo terpisah (code vs planning) per Irvine — supaya code repo bisa flip ke publik nanti tanpa expose strategy/IP planning artifacts
+- Git author: "Irvine" + GitHub noreply email (224080066+paramadinairvine-blip@users.noreply.github.com) — privacy
+- `min Sdk 24` sesuai NFR-COM-1 (sudah di build.gradle.kts)
+- `applicationId = "com.irvine.vinely"` (org dari `flutter create`)
+- `.gitkeep` ditambah di placeholder folders (features/, shared/, data/, core/, platform/, app/theme/) supaya struktur ter-commit
+
+**Gotchas:**
+- `.claude/` (BMad skill installations) awalnya ke-stage di planning repo (274 files) — di-ignore karena framework files, reinstallable
+
+### Hand-off ke Irvine (Task 6, AC4/AC5/AC6)
+
+Sebelum Story 1.1 close ke "done", lakukan ini di mesin Irvine:
+
+```powershell
+cd A:\irvine\Ngoding\Money_Manager\vinely
+flutter devices                       # konfirmasi emulator/device terdeteksi
+flutter run                           # di Android emulator (Pixel API 33+)
+# Verifikasi: "Hello Vinely" tampil, no error di console
+# Quit (q)
+
+# Connect device fisik via USB, USB debugging on
+flutter devices                       # confirm device fisik
+flutter run -d <device-id>            # di device fisik
+# Verifikasi: sama seperti emulator
+```
+
+Setelah verified, update sprint-status.yaml: `1-1-project-setup-smoke-test: done`.
 
 ### File List
 
-_To be filled — list semua file yang created/modified saat implement story ini. Expected:_
+**Actual files committed di github.com/paramadinairvine-blip/Vinely (commit f3981ff):**
 
-- `vinely/pubspec.yaml` (NEW)
+- `vinely/pubspec.yaml` (NEW) — 14 curated deps
 - `vinely/pubspec.lock` (NEW, generated)
-- `vinely/lib/main.dart` (NEW)
-- `vinely/lib/app/app.dart` (NEW)
-- `vinely/lib/app/router.dart` (NEW, placeholder)
-- `vinely/lib/app/theme/` (NEW, empty placeholder folders)
-- `vinely/lib/features/` (NEW, empty placeholder folder)
-- `vinely/lib/shared/` (NEW, empty placeholder folder)
-- `vinely/lib/data/` (NEW, empty placeholder folder)
-- `vinely/lib/core/` (NEW, empty placeholder folder)
-- `vinely/lib/platform/` (NEW, empty placeholder folder)
-- `vinely/test/widget_test.dart` (MODIFIED dari default)
-- `vinely/analysis_options.yaml` (NEW or MODIFIED)
-- `vinely/build_runner.yaml` (NEW, optional)
+- `vinely/lib/main.dart` (NEW) — `runApp(const ProviderScope(child: VinelyApp()))`
+- `vinely/lib/app/app.dart` (NEW) — VinelyApp + HelloVinelyScreen, Material 3 + green seed
+- `vinely/lib/app/router.dart` (NEW, placeholder) — comment-only, Story 1.7 implements
+- `vinely/lib/app/theme/.gitkeep` (NEW) — Story 1.2 implements tokens
+- `vinely/lib/features/.gitkeep` (NEW)
+- `vinely/lib/shared/.gitkeep` (NEW)
+- `vinely/lib/data/.gitkeep` (NEW)
+- `vinely/lib/core/.gitkeep` (NEW)
+- `vinely/lib/platform/.gitkeep` (NEW)
+- `vinely/test/widget_test.dart` (MODIFIED) — "Hello Vinely renders" smoke test
+- `vinely/analysis_options.yaml` (MODIFIED) — flutter_lints + custom_lint + avoid_print + prefer_relative_imports + prefer_single_quotes
 - `vinely/.gitignore` (NEW, Flutter standard)
-- `vinely/README.md` (NEW)
-- `vinely/android/app/build.gradle` (MODIFIED — set min API 24)
-- `vinely/android/app/src/main/AndroidManifest.xml` (MODIFIED — set app name "Vinely")
+- `vinely/.metadata` (NEW, Flutter standard)
+- `vinely/README.md` (NEW) — setup ≤30 menit
+- `vinely/android/app/build.gradle.kts` (configured) — `applicationId = "com.irvine.vinely"`, `minSdk = 24`, namespace = `"com.irvine.vinely"`, Java 17
+- `vinely/android/app/src/main/AndroidManifest.xml` (MODIFIED) — `android:label="Vinely"`
+
+**Tidak dibuat (deferred ke story berikutnya):**
+- `vinely/build_runner.yaml` — belum perlu (build_runner default config jalan)
+
+**Planning repo (github.com/paramadinairvine-blip/vinely-planning) — companion files:**
+- `.gitignore` (NEW) — ignore vinely/, _bmad/, .claude/, build/, secrets
+- `_bmad-output/**` (semua planning artifacts + sprint status + story spec)

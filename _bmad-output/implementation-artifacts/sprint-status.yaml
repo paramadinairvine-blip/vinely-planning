@@ -1,5 +1,5 @@
 # generated: 2026-05-10
-# last_updated: 2026-05-11 (Story 1.1 in-progress, Epic 1 in-progress)
+# last_updated: 2026-05-11 (Story 1.1 8/10 tasks done — blocked on Task 6 device verification)
 # project: Vinely (codename: Money_Manager)
 # project_key: NOKEY
 # tracking_system: file-system
@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-11
-last_updated_note: "Story 1.1 in-progress. Epic 1 in-progress."
+last_updated_note: "Story 1.1: Tasks 1-5, 7-10 done. Task 6 (run on emulator + device fisik) blocked on device availability. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
