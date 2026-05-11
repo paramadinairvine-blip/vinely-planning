@@ -252,8 +252,9 @@ Sebelum marking story ini "done":
 - **AC1 ✅** Bootstrap via `flutter create vinely --org com.irvine --platforms android` sukses
 - **AC2 ✅** 14 curated dependencies di pubspec.yaml, `flutter pub get` resolved tanpa conflict (pubspec.lock generated)
 - **AC3 ✅** `dart run build_runner build` sukses (36s, 2 outputs — riverpod_generator + drift_dev placeholder)
-- **AC4/AC5 ⏸️** Pending — butuh Irvine verify di emulator + device fisik (lihat hand-off di bawah)
-- **AC6 ⏸️** Pending — paired dengan AC4/AC5 (verify console clean saat `flutter run`)
+- **AC4 ✅** `flutter run -d emulator-5554` di Android 14 (Pixel AVD `vinely_pixel`) sukses — Gradle assembleDebug 65.1s, install 37.6s, "Flutter run key commands" appeared, app launch verified. Screenshot di `story-1-1-emulator-screenshot.png` — "Hello Vinely" text rendered centered, Material 3 active.
+- **AC5 ⏸️** Pending — butuh Irvine verify di Android device fisik (lihat hand-off di bawah)
+- **AC6 ✅** Console output saat `flutter run` clean dari Dart/Flutter errors. Warning yang muncul (Skipped 1491 frames, EGL_SWAP_BEHAVIOR_PRESERVED, SurfaceSyncGroup, Accessing hidden method) semuanya emulator/cold-start quirks, BUKAN app errors. Tidak ada `Exception`, `FATAL`, atau `Unhandled exception` dari Vinely.
 - **AC7 ✅** `flutter test` pass — "Hello Vinely renders" 1/1
 - **AC8 ✅** `flutter analyze` clean — "No issues found" (37.8s)
 - **AC9 ✅** Git init di vinely/, first commit `f3981ff`, pushed ke github.com/paramadinairvine-blip/Vinely (private). Planning artifacts terpisah di github.com/paramadinairvine-blip/vinely-planning (private).
@@ -269,24 +270,22 @@ Sebelum marking story ini "done":
 **Gotchas:**
 - `.claude/` (BMad skill installations) awalnya ke-stage di planning repo (274 files) — di-ignore karena framework files, reinstallable
 
-### Hand-off ke Irvine (Task 6, AC4/AC5/AC6)
+### Hand-off ke Irvine (Task 6 sisa: AC5 device fisik saja)
 
-Sebelum Story 1.1 close ke "done", lakukan ini di mesin Irvine:
+AC4 (emulator) sudah diverifikasi otomatis pakai AVD `vinely_pixel` (Android 14). Sisa cuma verify di device fisik:
 
 ```powershell
-cd A:\irvine\Ngoding\Money_Manager\vinely
-flutter devices                       # konfirmasi emulator/device terdeteksi
-flutter run                           # di Android emulator (Pixel API 33+)
-# Verifikasi: "Hello Vinely" tampil, no error di console
-# Quit (q)
+# Colok Android device fisik via USB
+# Pastikan USB debugging on di Developer Options
 
-# Connect device fisik via USB, USB debugging on
-flutter devices                       # confirm device fisik
+cd A:\irvine\Ngoding\Money_Manager\vinely
+flutter devices                       # confirm device fisik terdeteksi
 flutter run -d <device-id>            # di device fisik
-# Verifikasi: sama seperti emulator
+# Verifikasi: "Hello Vinely" tampil centered, console clean
+# Quit (q)
 ```
 
-Setelah verified, update sprint-status.yaml: `1-1-project-setup-smoke-test: done`.
+Setelah verified, update sprint-status.yaml: `1-1-project-setup-smoke-test: done`, lanjut Story 1.2.
 
 ### File List
 

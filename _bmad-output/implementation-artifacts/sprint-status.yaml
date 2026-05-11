@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-11
-last_updated_note: "Story 1.1: Tasks 1-5, 7-10 done. Task 6 (run on emulator + device fisik) blocked on device availability. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning."
+last_updated_note: "Story 1.1: 9/10 ACs verified (AC4 emulator confirmed via AVD vinely_pixel Android 14, screenshot at story-1-1-emulator-screenshot.png). Sisa: AC5 device fisik — handoff to Irvine. Code repo: github.com/paramadinairvine-blip/Vinely. Planning repo: github.com/paramadinairvine-blip/vinely-planning."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
