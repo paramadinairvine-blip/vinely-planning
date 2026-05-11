@@ -1,0 +1,37 @@
+# Vinely Flutter project — tracked in separate repo (github.com/paramadinairvine-blip/Vinely)
+vinely/
+
+# BMad framework files — reinstallable, not part of project artifacts
+_bmad/
+.claude/
+
+# IDE & editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.history/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build / output directories
+build/
+dist/
+out/
+
+# Logs
+*.log
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/

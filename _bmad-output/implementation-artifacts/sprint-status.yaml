@@ -1,0 +1,146 @@
+# generated: 2026-05-10
+# last_updated: 2026-05-11 (Story 1.1 in-progress, Epic 1 in-progress)
+# project: Vinely (codename: Money_Manager)
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-05-10
+last_updated: 2026-05-11
+last_updated_note: "Story 1.1 in-progress. Epic 1 in-progress."
+project: Vinely
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  # ============================================================
+  # MVP (Phase 1) — 8 Epics, 41 Stories
+  # ============================================================
+
+  # --- Epic 1: Foundation & Onboarding ---
+  epic-1: in-progress
+  1-1-project-setup-smoke-test: in-progress
+  1-2-theme-tokens-vinelytokens-extension: backlog
+  1-3-database-schema-encryption: backlog
+  1-4-pin-setup-encryption-key-derivation: backlog
+  1-5-welcome-screen-no-signup-flow: backlog
+  1-6-wallet-wizard-onboarding: backlog
+  1-7-lock-screen-bottom-navigation-shell: backlog
+  epic-1-retrospective: optional
+
+  # --- Epic 2: Daily Transaction Capture ---
+  epic-2: backlog
+  2-1-capture-textbox-natural-language-parser: backlog
+  2-2-capture-confirm-sheet: backlog
+  2-3-foto-struk-ocr-single-image: backlog
+  2-4-bulk-ocr-processing: backlog
+  2-5-lump-sum-entry: backlog
+  2-6-smart-suggestions-engine: backlog
+  2-7-edit-delete-transaction: backlog
+  2-8-transaction-notes: backlog
+  epic-2-retrospective: optional
+
+  # --- Epic 3: Wallet & Transfer Management ---
+  epic-3: backlog
+  3-1-wallet-list-detail-view: backlog
+  3-2-add-edit-delete-wallet: backlog
+  3-3-transfer-antar-wallet-anti-double-counting: backlog
+  3-4-wallet-picker-sheet: backlog
+  epic-3-retrospective: optional
+
+  # --- Epic 4: Categories & Tags ---
+  epic-4: backlog
+  4-1-default-categories-seeded: backlog
+  4-2-custom-category-crud: backlog
+  4-3-tag-management: backlog
+  4-4-per-wallet-default-category: backlog
+  epic-4-retrospective: optional
+
+  # --- Epic 5: Dashboard & Monthly Reporting ---
+  epic-5: backlog
+  5-1-net-worth-hero-component: backlog
+  5-2-wallet-stack-multi-wallet-visualization: backlog
+  5-3-monthly-total-top-categories: backlog
+  5-4-recent-transactions-feed: backlog
+  5-5-monthly-report-screen: backlog
+  5-6-drill-down-kategori-to-transactions: backlog
+  5-7-filter-transaksi: backlog
+  epic-5-retrospective: optional
+
+  # --- Epic 6: Backfill & Gap Recovery ---
+  epic-6: backlog
+  6-1-gap-detection-logic: backlog
+  6-2-backfill-flow-screen: backlog
+  6-3-tidak-tercatat-status: backlog
+  epic-6-retrospective: optional
+
+  # --- Epic 7: Data Backup, Export & Privacy Controls ---
+  epic-7: backlog
+  7-1-csv-export: backlog
+  7-2-encrypted-backup-google-drive-manual: backlog
+  7-3-auto-backup-scheduler: backlog
+  7-4-restore-from-backup: backlog
+  7-5-delete-my-data-uu-pdp-compliance: backlog
+  epic-7-retrospective: optional
+
+  # --- Epic 8: Notifications & Reminders ---
+  epic-8: backlog
+  8-1-daily-reminder-configurable: backlog
+  8-2-weekly-summary-notification: backlog
+  8-3-quiet-hours-frequency-cap: backlog
+  8-4-notification-settings-screen: backlog
+  epic-8-retrospective: optional
+
+  # ============================================================
+  # Phase 2 — Stub Epics (no detailed stories yet)
+  # ============================================================
+
+  # --- Epic 9: Auto-Detect & Voice Capture ---
+  epic-9: backlog
+  epic-9-retrospective: optional
+
+  # --- Epic 10: AI Insights, Goals & Indonesia Context ---
+  epic-10: backlog
+  epic-10-retrospective: optional
+
+  # --- Epic 11: Cloud Sync & Web Companion ---
+  epic-11: backlog
+  epic-11-retrospective: optional
+
+  # ============================================================
+  # Phase 3 — Stub Epic (no detailed stories yet)
+  # ============================================================
+
+  # --- Epic 12: Sharing & Multi-User ---
+  epic-12: backlog
+  epic-12-retrospective: optional
