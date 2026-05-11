@@ -62,12 +62,12 @@ development_status:
   epic-2: backlog
   2-1-capture-textbox-natural-language-parser: done
   2-2-capture-confirm-sheet: done
-  2-3-foto-struk-ocr-single-image: backlog
-  2-4-bulk-ocr-processing: backlog
-  2-5-lump-sum-entry: backlog
-  2-6-smart-suggestions-engine: backlog
-  2-7-edit-delete-transaction: backlog
-  2-8-transaction-notes: backlog
+  2-3-foto-struk-ocr-single-image: deferred
+  2-4-bulk-ocr-processing: deferred
+  2-5-lump-sum-entry: done
+  2-6-smart-suggestions-engine: partial
+  2-7-edit-delete-transaction: done
+  2-8-transaction-notes: done
   epic-2-retrospective: optional
 
   # --- Epic 3: Wallet & Transfer Management ---
