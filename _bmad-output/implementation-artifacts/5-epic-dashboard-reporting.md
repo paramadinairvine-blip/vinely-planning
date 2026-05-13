@@ -1,12 +1,12 @@
 # Epic 5: Dashboard & Monthly Reporting — Stories 5.1 – 5.7
 
-Status: 5.1 + 5.3 + 5.4 + 5.5 + 5.6 + 5.7 done. 5.2 partial (wallet stack widget exists; could be polished in dashboard tab itself).
+Status: 5.1 – 5.7 done.
 
 ## 5.1 Net Worth Hero
 `NetWorthHero` card now sits above CaptureTextbox on Home. Big number = total saldo across all active wallets via `aggregationServiceProvider.netWorth()`. Two stat tiles below: bulan-ini pemasukan (sage) and pengeluaran (warm charcoal).
 
-## 5.2 Wallet Stack — partial
-`WalletStackCard` exists in dashboard/presentation/widgets but the Home screen currently uses the simpler `_WalletListCard` from `app.dart`. Swap when ready — both render the same data.
+## 5.2 Wallet Stack — DONE
+Home screen now renders `WalletStackCard` (the simpler `_WalletListCard` was removed). Each row pulls a live balance via `walletBalanceProvider(walletId)` so credit-card limits + transfers are reflected correctly. Tapping a row opens `WalletDetailScreen`.
 
 ## 5.3 Monthly Total + Top Categories
 `TopCategoriesCard` (top-5 by expense) lives on the Laporan tab inside `MonthlyReportScreen`. Each row shows category name, total in IDR, and a horizontal progress bar against monthly total — tappable to drill down.
@@ -30,6 +30,5 @@ Already shipped as part of Story 2.1/2.2 via `_RecentTransactionsCard` on Home. 
 - 115/115 active + 2 skipped (`main_shell_test`'s two integration cases — full Riverpod + DB + AppLifecycle + capture widget have timer/pump-settle interactions that the unit test surface mishandles. The AppRouter test still covers MainShell render-after-unlock with the database override).
 
 ## Deferred / Notes
-- WalletStack as primary Home wallet panel (instead of `_WalletListCard`).
 - "Drill-down filter persistence" — when user filters, drilling into a category drops the filter. Add filter awareness to `transactionsForCategory` when needed.
 - Type-of-day weighted top categories (architectural decision for charts) — out of MVP.

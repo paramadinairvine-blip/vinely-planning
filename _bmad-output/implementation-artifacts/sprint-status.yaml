@@ -35,8 +35,8 @@
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 
 generated: 2026-05-10
-last_updated: 2026-05-11
-last_updated_note: "Story 1.5 DONE. WelcomeScreen + AppRouter (AsyncNotifier-based: notSetUp/locked/unlocked → WelcomeScreen/PinUnlockScreen/HelloVinelyScreen). AnimatedSwitcher transitions with VinelyMotion. PinSetup/PinUnlock controllers wire onSetupComplete/onUnlocked → markUnlocked. SplashScreen during AsyncLoading. 60/60 tests pass. Demo tiles removed from HelloVinelyScreen — proper routing replaces them. Next: Story 1.6 (Wallet Wizard Onboarding) — Indonesia wallet defaults + initial balance + navigate to home."
+last_updated: 2026-05-13
+last_updated_note: "MVP wrap-up pass. Epic 8 fully wired: NotificationScheduler (computeNextDaily honors quiet hours, computeNextWeekly = next Sat 10:00) + flutter_local_notifications init in main.dart + Android receivers + per-toggle reapply on settings screen. Story 4.4 UI: wallet form gains optional default-category dropdown; capture confirm sheet now picks category from wallet.defaultCategoryId on wallet change. Story 2.6 history engine: SuggestionEngine with 10-sample floor + 50% confidence floor, prefix-containment merchant matching; surfaced as 'Saran dari riwayat' chip in confirm sheet. Story 5.2: Home swapped _WalletListCard for WalletStackCard (per-wallet live balance via walletBalanceProvider). 134/134 active + 2 skipped. flutter analyze clean."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
@@ -59,13 +59,13 @@ development_status:
   epic-1-retrospective: optional
 
   # --- Epic 2: Daily Transaction Capture ---
-  epic-2: backlog
+  epic-2: in-progress
   2-1-capture-textbox-natural-language-parser: done
   2-2-capture-confirm-sheet: done
   2-3-foto-struk-ocr-single-image: deferred
   2-4-bulk-ocr-processing: deferred
   2-5-lump-sum-entry: done
-  2-6-smart-suggestions-engine: partial
+  2-6-smart-suggestions-engine: done
   2-7-edit-delete-transaction: done
   2-8-transaction-notes: done
   epic-2-retrospective: optional
@@ -79,17 +79,17 @@ development_status:
   epic-3-retrospective: optional
 
   # --- Epic 4: Categories & Tags ---
-  epic-4: backlog
-  4-1-default-categories-seeded: backlog
-  4-2-custom-category-crud: backlog
-  4-3-tag-management: backlog
-  4-4-per-wallet-default-category: backlog
+  epic-4: done
+  4-1-default-categories-seeded: done
+  4-2-custom-category-crud: done
+  4-3-tag-management: done
+  4-4-per-wallet-default-category: done
   epic-4-retrospective: optional
 
   # --- Epic 5: Dashboard & Monthly Reporting ---
-  epic-5: in-progress
+  epic-5: done
   5-1-net-worth-hero-component: done
-  5-2-wallet-stack-multi-wallet-visualization: partial
+  5-2-wallet-stack-multi-wallet-visualization: done
   5-3-monthly-total-top-categories: done
   5-4-recent-transactions-feed: done
   5-5-monthly-report-screen: done
@@ -114,10 +114,10 @@ development_status:
   epic-7-retrospective: optional
 
   # --- Epic 8: Notifications & Reminders ---
-  epic-8: in-progress
-  8-1-daily-reminder-configurable: partial
-  8-2-weekly-summary-notification: partial
-  8-3-quiet-hours-frequency-cap: partial
+  epic-8: done
+  8-1-daily-reminder-configurable: done
+  8-2-weekly-summary-notification: done
+  8-3-quiet-hours-frequency-cap: done
   8-4-notification-settings-screen: done
   epic-8-retrospective: optional
 
