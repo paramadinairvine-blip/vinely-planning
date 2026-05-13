@@ -36,7 +36,7 @@
 
 generated: 2026-05-10
 last_updated: 2026-05-13
-last_updated_note: "Code review pass (commit 7ab8548) → 10 patches applied. Epic 8 retrospective DONE (epic-8-retro-2026-05-13.md) covering Epic 4 + 5 + 8 + Story 2.6 batch closure. Status drift fix: Epic 1 / 3 / 6 promoted to done (all stories were already done); Epic 2 + 7 stay in-progress because of deferred items (OCR 2.3/2.4, Drive 7.2/7.3/7.4). Primary remaining risk: device verification (notifications fire, Doze, BOOT_COMPLETED reschedule) on Samsung A55 — not done."
+last_updated_note: "Device verification DONE on Samsung A55 (Android 15) — see device-verification-2026-05-13.md. Notification subsystem functionally verified end-to-end: POST_NOTIFICATIONS runtime grant (USER_SET), alarm registers at correct times, settings-toggle re-apply (cancel + reschedule confirmed via dumpsys), daily reminder actually fires on device, tap-notification opens app, BOOT_COMPLETED reschedule survives reboot (re-registered at 14:19 after first unlock, no app launch needed). Primary MVP risk from retro CLOSED. Deferred device checks (WalletStackCard with data, backfill banner, SQLCipher smoke) require user-data setup — low priority because underlying logic is unit-tested."
 project: Vinely
 project_key: NOKEY
 tracking_system: file-system
